@@ -20,7 +20,7 @@ const projects: Project[] = [
     category: 'AI / DEVELOPER TOOLS',
     description:
       'LLM-powered code analysis platform that reviews Java, Python, and TypeScript pull requests, detects anti-patterns, and generates automated JUnit/Jest test suites with refactoring suggestions.',
-    githubUrl: 'https://github.com/All-Hands-AI/OpenHands',
+    githubUrl: 'https://github.com/Dhilsath17/Dhilsath17',
     tech: ['Python', 'OpenAI / Claude API', 'React.js', 'TypeScript', 'Spring Boot', 'Docker'],
     metrics: [
       { label: 'ENGINE', value: 'LLM + AST' },
@@ -34,7 +34,7 @@ const projects: Project[] = [
     category: 'GENERATIVE AI / RAG',
     description:
       'Retrieval-Augmented Generation (RAG) chatbot for corporate training and technical documentation, enabling instant semantic search, citation-backed answers, and multi-document Q&A.',
-    githubUrl: 'https://github.com/infiniflow/ragflow',
+    githubUrl: 'https://github.com/Dhilsath17/Dhilsath17',
     tech: ['Python', 'LangChain', 'Vector DB', 'React.js', 'FastAPI', 'AWS S3'],
     metrics: [
       { label: 'PIPELINE', value: 'Semantic RAG' },
@@ -48,7 +48,7 @@ const projects: Project[] = [
     category: 'AI / EDTECH PLATFORM',
     description:
       'Interactive placement readiness platform that evaluates resumes against job descriptions, conducts adaptive technical mock interviews, and provides real-time feedback on DSA and system design.',
-    githubUrl: 'https://github.com/vercel/chatbot',
+    githubUrl: 'https://github.com/Dhilsath17/Dhilsath17',
     tech: ['React.js', 'TypeScript', 'Node.js', 'LLM APIs', 'MongoDB', 'Tailwind CSS'],
     metrics: [
       { label: 'MODES', value: 'Mock Interviews' },
@@ -62,7 +62,7 @@ const projects: Project[] = [
     category: 'DATA SCIENCE / ML',
     description:
       'End-to-end machine learning pipeline with exploratory data analysis, feature engineering, and a classification model deployed via REST API to predict customer churn and visualize risk segments.',
-    githubUrl: 'https://github.com/microsoft/generative-ai-for-beginners',
+    githubUrl: 'https://github.com/Dhilsath17/Dhilsath17',
     tech: ['Python', 'Pandas', 'NumPy', 'scikit-learn', 'FastAPI', 'React.js'],
     metrics: [
       { label: 'MODEL', value: 'Random Forest / XGB' },
@@ -76,7 +76,7 @@ const projects: Project[] = [
     category: 'GENAI / LLMOps',
     description:
       'Workbench for testing, versioning, and benchmarking developer prompts across multiple LLMs with latency tracking, token cost analytics, and automated output validation.',
-    githubUrl: 'https://github.com/langflow-ai/langflow',
+    githubUrl: 'https://github.com/Dhilsath17/Dhilsath17',
     tech: ['React.js', 'TypeScript', 'Node.js', 'PostgreSQL', 'LLM APIs', 'Docker'],
     metrics: [
       { label: 'BENCHMARK', value: 'Multi-Model' },
@@ -92,7 +92,7 @@ const projects: Project[] = [
     category: 'FULL STACK / CLOUD',
     description:
       'Full-stack inventory solution with real-time stock tracking, supplier management, low-stock alerts, REST APIs, JWT authentication, MongoDB integration, and AWS deployment.',
-    githubUrl: 'https://github.com/purshink/ReactJS-Spring-Boot-Full-Stack-App',
+    githubUrl: 'https://github.com/Dhilsath17/Dhilsath17',
     tech: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'JWT', 'AWS', 'REST APIs'],
     metrics: [
       { label: 'TRACKING', value: 'Real-Time Stock' },
@@ -106,7 +106,7 @@ const projects: Project[] = [
     category: 'ENTERPRISE / MICROSERVICES',
     description:
       'LMS for certification-based courses with enrollment, learner progress tracking, quizzes, assessments, REST APIs, Google authentication, MySQL, and containerized deployment.',
-    githubUrl: 'https://github.com/topics/spring-boot-react',
+    githubUrl: 'https://github.com/Dhilsath17/Dhilsath17',
     tech: ['Angular', 'Spring Boot', 'MySQL', 'OAuth2', 'Docker', 'Kubernetes', 'REST APIs'],
     metrics: [
       { label: 'AUTH', value: 'Google OAuth2' },
@@ -120,7 +120,7 @@ const projects: Project[] = [
     category: 'JAVA / SPRING CLOUD',
     description:
       'Distributed e-commerce architecture built with Spring Boot microservices, API Gateway, Eureka Service Discovery, JWT security, and React.js storefront with CI/CD via GitHub Actions.',
-    githubUrl: 'https://github.com/topics/react-springboot',
+    githubUrl: 'https://github.com/Dhilsath17/Dhilsath17',
     tech: ['Java', 'Spring Boot', 'Microservices', 'API Gateway', 'React.js', 'Docker', 'AWS'],
     metrics: [
       { label: 'ARCHITECTURE', value: 'Microservices' },
@@ -134,7 +134,7 @@ const projects: Project[] = [
     category: 'ENTERPRISE JAVA / FINTECH',
     description:
       'Customized Chit Fund modules, subscriber contribution and auction transactions, monthly payment tracking, Daybook Entry Report, testing, debugging, and maintenance.',
-    githubUrl: 'https://github.com/bezkoder',
+    githubUrl: 'https://github.com/Dhilsath17/Dhilsath17',
     tech: ['Core Java', 'JSP', 'jQuery', 'Oracle 9i', 'Jasper Reports'],
     metrics: [
       { label: 'REPORTING', value: 'Jasper Reports' },
@@ -148,7 +148,7 @@ const projects: Project[] = [
     category: 'B2B E-SERVICE & PRODUCT DEV',
     description:
       'Customer-focused online product development solution for SMEs, considering product diversity, brand portfolio, innovation capability, and product-development experience.',
-    githubUrl: 'https://github.com/erweixin/Go-GenAI-Stack',
+    githubUrl: 'https://github.com/Dhilsath17/Dhilsath17',
     tech: ['B2B E-Service', 'Fuzzy Preference', 'Product Development', 'SME Solutions'],
     metrics: [
       { label: 'DOMAIN', value: 'B2B SME' },
